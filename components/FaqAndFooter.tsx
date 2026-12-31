@@ -16,13 +16,13 @@ export function FaqAndFooter() {
 
   return (
     <>
-      <section id="faq" className="border-t border-neutral-200 bg-[#f6f6f7] py-16 sm:py-24">
+      <section id="faq" className="border-t border-neutral-200 bg-[#f5f5f5] py-16 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#e50914]">
               Frequently Asked Questions
             </span>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0a0a0a] sm:text-4xl">
+            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-4xl">
               Got questions? We&apos;ve got answers
             </h2>
           </div>
@@ -37,7 +37,7 @@ export function FaqAndFooter() {
                 >
                   <button
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-sm font-extrabold text-[#0a0a0a] sm:text-base cursor-pointer"
+                    className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-sm font-extrabold text-[#1c1c1b] sm:text-base cursor-pointer"
                   >
                     <span>{faq.q}</span>
                     <ChevronDown
@@ -91,7 +91,7 @@ export function FaqAndFooter() {
               {submitted ? (
                 <div className="flex h-full flex-col items-center justify-center py-8 text-center">
                   <CheckCircle2 className="h-14 w-14 text-[#e50914]" />
-                  <h3 className="mt-4 text-2xl font-extrabold text-[#0a0a0a]">
+                  <h3 className="mt-4 text-2xl font-extrabold text-[#1c1c1b]">
                     We&apos;ve received your request!
                   </h3>
                   <p className="mt-2 max-w-md text-sm text-neutral-600">
@@ -99,7 +99,7 @@ export function FaqAndFooter() {
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="mt-6 rounded-lg border border-neutral-300 px-5 py-2.5 text-sm font-bold text-[#0a0a0a] hover:bg-neutral-50 cursor-pointer"
+                    className="mt-6 rounded-lg border border-neutral-300 px-5 py-2.5 text-sm font-bold text-[#1c1c1b] hover:bg-neutral-50 cursor-pointer"
                   >
                     Submit Another Inquiry
                   </button>
@@ -115,7 +115,7 @@ export function FaqAndFooter() {
                         required
                         type="text"
                         placeholder="e.g. Chinedu Okafor"
-                        className="w-full rounded-xl border border-neutral-300 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0a0a0a]"
+                        className="w-full rounded-xl border border-neutral-300 px-4 py-3 text-sm outline-none transition-colors focus:border-[#1c1c1b]"
                       />
                     </div>
                     <div>
@@ -126,7 +126,7 @@ export function FaqAndFooter() {
                         required
                         type="tel"
                         placeholder="+234 800 000 0000"
-                        className="w-full rounded-xl border border-neutral-300 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0a0a0a]"
+                        className="w-full rounded-xl border border-neutral-300 px-4 py-3 text-sm outline-none transition-colors focus:border-[#1c1c1b]"
                       />
                     </div>
                   </div>
@@ -139,7 +139,7 @@ export function FaqAndFooter() {
                       required
                       type="email"
                       placeholder="you@example.com"
-                      className="w-full rounded-xl border border-neutral-300 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0a0a0a]"
+                      className="w-full rounded-xl border border-neutral-300 px-4 py-3 text-sm outline-none transition-colors focus:border-[#1c1c1b]"
                     />
                   </div>
 
@@ -150,7 +150,7 @@ export function FaqAndFooter() {
                       </label>
                       <select
                         defaultValue={COURSES[0].title}
-                        className="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm outline-none transition-colors focus:border-[#0a0a0a]"
+                        className="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm outline-none transition-colors focus:border-[#1c1c1b]"
                       >
                         {COURSES.map((c) => (
                           <option key={c.id} value={c.title}>
@@ -165,7 +165,7 @@ export function FaqAndFooter() {
                       </label>
                       <select
                         defaultValue="Lagos — Yaba Hackerspace"
-                        className="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm outline-none transition-colors focus:border-[#0a0a0a]"
+                        className="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm outline-none transition-colors focus:border-[#1c1c1b]"
                       >
                         <option>Lagos — Yaba Hackerspace</option>
                         <option>Lagos — Ikeja Hackerspace</option>
@@ -177,7 +177,7 @@ export function FaqAndFooter() {
 
                   <button
                     type="submit"
-                    className="mt-2 w-full rounded-xl bg-[#0a0a0a] py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#e50914] cursor-pointer"
+                    className="mt-2 w-full rounded-xl bg-[#1c1c1b] py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#e50914] cursor-pointer"
                   >
                     Request Free Call &amp; Syllabus
                   </button>
@@ -191,7 +191,7 @@ export function FaqAndFooter() {
         </div>
       </section>
 
-      <footer className="bg-[#0a0a0a] text-neutral-400">
+      <footer className="bg-[#1c1c1b] text-neutral-400">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-5">
             <div className="lg:col-span-2">

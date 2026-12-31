@@ -22,7 +22,7 @@ export default function HomePage() {
   }
 
   return (
-    <div className="min-h-screen bg-white text-[#0a0a0a]">
+    <div className="min-h-screen bg-white text-[#1c1c1b]">
       <Navbar onOpenApply={openApply} />
       <main>
         <HeroSection onOpenApply={openApply} />

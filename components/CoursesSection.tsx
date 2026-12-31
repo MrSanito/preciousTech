@@ -38,7 +38,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
             <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#e50914]">
               Our Schools &amp; Bootcamps
             </span>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0a0a0a] sm:text-4xl">
+            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-4xl">
               Programs built for the jobs hiring today
             </h2>
             <p className="mt-3 text-base text-neutral-600">
@@ -47,7 +47,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
           </div>
 
           <p className="text-sm font-semibold text-neutral-500">
-            Showing <span className="text-[#0a0a0a]">{filteredCourses.length}</span> program
+            Showing <span className="text-[#1c1c1b]">{filteredCourses.length}</span> program
             {filteredCourses.length === 1 ? "" : "s"}
           </p>
         </div>
@@ -61,8 +61,8 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
                 onClick={() => setActiveSchool(category)}
                 className={`rounded-full px-4 py-2 text-sm font-semibold transition-all cursor-pointer ${
                   active
-                    ? "bg-[#0a0a0a] text-white shadow-sm"
-                    : "border border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-400 hover:text-[#0a0a0a]"
+                    ? "bg-[#1c1c1b] text-white shadow-sm"
+                    : "border border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-400 hover:text-[#1c1c1b]"
                 }`}
               >
                 {category}
@@ -75,7 +75,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
           {filteredCourses.map((course) => (
             <article
               key={course.id}
-              className="group flex flex-col rounded-2xl border border-neutral-200 bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#0a0a0a] hover:shadow-xl"
+              className="group flex flex-col rounded-2xl border border-neutral-200 bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#1c1c1b] hover:shadow-xl"
             >
               <div className="flex items-start justify-between gap-2">
                 <span
@@ -91,7 +91,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
                 )}
               </div>
 
-              <h3 className="mt-4 text-xl font-extrabold tracking-tight text-[#0a0a0a] group-hover:text-[#e50914] transition-colors">
+              <h3 className="mt-4 text-xl font-extrabold tracking-tight text-[#1c1c1b] group-hover:text-[#e50914] transition-colors">
                 {course.title}
               </h3>
 
@@ -131,7 +131,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
               <div className="mt-4 flex items-center gap-2">
                 <button
                   onClick={() => setSelectedCourse(course)}
-                  className="flex-1 rounded-lg border border-neutral-300 py-2.5 text-sm font-bold text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-neutral-50 cursor-pointer"
+                  className="flex-1 rounded-lg border border-neutral-300 py-2.5 text-sm font-bold text-[#1c1c1b] transition-colors hover:border-[#1c1c1b] hover:bg-neutral-50 cursor-pointer"
                 >
                   View Syllabus
                 </button>
@@ -171,7 +171,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
               {selectedCourse.school}
             </span>
 
-            <h3 className="mt-3 text-2xl font-extrabold text-[#0a0a0a]">
+            <h3 className="mt-3 text-2xl font-extrabold text-[#1c1c1b]">
               {selectedCourse.title}
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-neutral-600">
@@ -181,11 +181,11 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
             <div className="mt-5 grid grid-cols-3 gap-3 rounded-xl border border-neutral-200 bg-neutral-50 p-4 text-center">
               <div>
                 <p className="text-[11px] font-semibold uppercase text-neutral-500">Duration</p>
-                <p className="mt-0.5 text-sm font-bold text-[#0a0a0a]">{selectedCourse.duration}</p>
+                <p className="mt-0.5 text-sm font-bold text-[#1c1c1b]">{selectedCourse.duration}</p>
               </div>
               <div>
                 <p className="text-[11px] font-semibold uppercase text-neutral-500">Level</p>
-                <p className="mt-0.5 text-sm font-bold text-[#0a0a0a]">{selectedCourse.level}</p>
+                <p className="mt-0.5 text-sm font-bold text-[#1c1c1b]">{selectedCourse.level}</p>
               </div>
               <div>
                 <p className="text-[11px] font-semibold uppercase text-neutral-500">Tuition</p>
@@ -194,7 +194,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
             </div>
 
             <div className="mt-6">
-              <h4 className="flex items-center gap-2 text-sm font-extrabold uppercase tracking-wider text-[#0a0a0a]">
+              <h4 className="flex items-center gap-2 text-sm font-extrabold uppercase tracking-wider text-[#1c1c1b]">
                 <BookOpen className="h-4 w-4 text-[#e50914]" />
                 What You&apos;ll Build &amp; Learn
               </h4>
@@ -232,7 +232,7 @@ export function CoursesSection({ onOpenApply }: CoursesSectionProps) {
               </button>
               <button
                 onClick={() => setSelectedCourse(null)}
-                className="rounded-xl border border-neutral-300 px-6 py-3 text-sm font-semibold text-[#0a0a0a] hover:bg-neutral-50 cursor-pointer"
+                className="rounded-xl border border-neutral-300 px-6 py-3 text-sm font-semibold text-[#1c1c1b] hover:bg-neutral-50 cursor-pointer"
               >
                 Close
               </button>

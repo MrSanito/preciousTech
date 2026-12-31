@@ -18,7 +18,7 @@ export function HeroSection({ onOpenApply }: HeroSectionProps) {
             <Sparkles className="h-3.5 w-3.5 text-[#e50914]" />
           </div>
 
-          <h1 className="text-4xl font-extrabold leading-[1.06] tracking-tight text-[#0a0a0a] sm:text-5xl lg:text-[56px]">
+          <h1 className="font-display text-4xl font-black leading-[1.05] tracking-[-0.02em] text-[#1c1c1b] sm:text-5xl lg:text-[54px]">
             Launch your tech career with{" "}
             <span className="relative inline-block text-[#e50914]">
               AI-powered
@@ -41,14 +41,14 @@ export function HeroSection({ onOpenApply }: HeroSectionProps) {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href="#courses"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#e50914] px-6 py-3.5 text-sm font-bold text-white shadow-md shadow-[#e50914]/20 transition-all hover:bg-[#c20710] hover:shadow-lg"
+              className="font-display inline-flex items-center justify-center gap-2 rounded-md bg-[#e50914] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-md shadow-[#e50914]/20 transition-all hover:bg-[#c20710] hover:shadow-lg"
             >
-              Explore Bootcamps
+              Explore Programmes
               <ArrowRight className="h-4 w-4" />
             </a>
             <button
               onClick={() => onOpenApply()}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#0a0a0a] bg-white px-6 py-3.5 text-sm font-bold text-[#0a0a0a] transition-colors hover:bg-[#0a0a0a] hover:text-white cursor-pointer"
+              className="font-display inline-flex items-center justify-center gap-2 rounded-md border-2 border-[#1c1c1b] bg-white px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-[#1c1c1b] transition-colors hover:bg-[#1c1c1b] hover:text-white cursor-pointer"
             >
               <PlayCircle className="h-4 w-4" />
               Book Free Consultation
@@ -62,21 +62,21 @@ export function HeroSection({ onOpenApply }: HeroSectionProps) {
                   <Star key={i} className="h-4 w-4 fill-current" />
                 ))}
               </div>
-              <span className="text-sm font-bold text-[#0a0a0a]">4.5/5</span>
+              <span className="text-sm font-bold text-[#1c1c1b]">4.5/5</span>
               <span className="text-xs text-neutral-500">on Course Report</span>
             </div>
 
             <div className="flex items-center gap-2 text-sm text-neutral-700">
               <CheckCircle2 className="h-4 w-4 text-[#e50914]" />
               <span>
-                <strong className="font-bold text-[#0a0a0a]">50,000+</strong> graduates trained
+                <strong className="font-bold text-[#1c1c1b]">50,000+</strong> graduates trained
               </span>
             </div>
           </div>
         </div>
 
         <div className="relative lg:col-span-6">
-          <div className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-[#0a0a0a] shadow-2xl">
+          <div className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-[#1c1c1b] shadow-2xl">
             <img
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
               alt="Students collaborating inside PreciousTech bootcamp hackerspace"
@@ -98,10 +98,10 @@ export function HeroSection({ onOpenApply }: HeroSectionProps) {
 
           <div className="absolute -left-4 top-6 hidden rounded-xl border border-neutral-200 bg-white px-4 py-3 shadow-lg sm:block">
             <p className="text-xs font-semibold text-neutral-500">Placement Support</p>
-            <p className="text-lg font-extrabold text-[#0a0a0a]">85% Career Rate</p>
+            <p className="text-lg font-extrabold text-[#1c1c1b]">85% Career Rate</p>
           </div>
 
-          <div className="absolute -right-3 -top-4 hidden rounded-xl bg-[#0a0a0a] px-4 py-2.5 text-white shadow-lg sm:block">
+          <div className="absolute -right-3 -top-4 hidden rounded-xl bg-[#1c1c1b] px-4 py-2.5 text-white shadow-lg sm:block">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-neutral-400">
               AI-Native Curriculum
             </p>

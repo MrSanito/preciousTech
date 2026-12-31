@@ -68,13 +68,13 @@ export function MethodSection() {
   const current = MODE_DETAILS[mode];
 
   return (
-    <section id="method" className="border-y border-neutral-200 bg-[#f6f6f7] py-16 sm:py-24">
+    <section id="method" className="border-y border-neutral-200 bg-[#f5f5f5] py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#e50914]">
             The Hackerspace Method
           </span>
-          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0a0a0a] sm:text-4xl">
+          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-4xl">
             Why 50,000+ learners chose PreciousTech
           </h2>
           <p className="mt-3 text-base text-neutral-600">
@@ -93,7 +93,7 @@ export function MethodSection() {
                 <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#e50914]/10 text-[#e50914]">
                   <Icon className="h-5 w-5" />
                 </div>
-                <h3 className="mt-4 text-lg font-extrabold text-[#0a0a0a]">
+                <h3 className="mt-4 text-lg font-extrabold text-[#1c1c1b]">
                   {pillar.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-neutral-600">
@@ -106,13 +106,13 @@ export function MethodSection() {
 
         <div className="mt-16 grid items-center gap-10 rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm sm:p-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <div className="relative overflow-hidden rounded-2xl bg-[#0a0a0a]">
+            <div className="relative overflow-hidden rounded-2xl bg-[#1c1c1b]">
               <img
                 src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
                 alt="PreciousTech collaborative learning session"
                 className="aspect-[16/10] w-full object-cover"
               />
-              <div className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full bg-[#0a0a0a]/85 px-3 py-1.5 text-xs font-bold text-white backdrop-blur-xs">
+              <div className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full bg-[#1c1c1b]/85 px-3 py-1.5 text-xs font-bold text-white backdrop-blur-xs">
                 <span className="h-2 w-2 rounded-full bg-[#e50914]" />
                 {mode === "hackerspace" ? "Lagos & Abuja Campus" : "Live Remote Classroom"}
               </div>
@@ -125,8 +125,8 @@ export function MethodSection() {
                 onClick={() => setMode("hackerspace")}
                 className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition-all cursor-pointer ${
                   mode === "hackerspace"
-                    ? "bg-[#0a0a0a] text-white shadow-xs"
-                    : "text-neutral-600 hover:text-[#0a0a0a]"
+                    ? "bg-[#1c1c1b] text-white shadow-xs"
+                    : "text-neutral-600 hover:text-[#1c1c1b]"
                 }`}
               >
                 <Building2 className="h-4 w-4" />
@@ -136,8 +136,8 @@ export function MethodSection() {
                 onClick={() => setMode("online")}
                 className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition-all cursor-pointer ${
                   mode === "online"
-                    ? "bg-[#0a0a0a] text-white shadow-xs"
-                    : "text-neutral-600 hover:text-[#0a0a0a]"
+                    ? "bg-[#1c1c1b] text-white shadow-xs"
+                    : "text-neutral-600 hover:text-[#1c1c1b]"
                 }`}
               >
                 <Wifi className="h-4 w-4" />
@@ -145,7 +145,7 @@ export function MethodSection() {
               </button>
             </div>
 
-            <h3 className="mt-6 text-2xl font-extrabold tracking-tight text-[#0a0a0a] sm:text-3xl">
+            <h3 className="mt-6 text-2xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-3xl">
               {current.headline}
             </h3>
 

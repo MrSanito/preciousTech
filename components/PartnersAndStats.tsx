@@ -16,7 +16,7 @@ export function PartnersAndStats() {
             {repeated.map((partner, idx) => (
               <span
                 key={`${partner}-${idx}`}
-                className="shrink-0 text-sm font-extrabold tracking-[0.22em] text-neutral-400 transition-colors hover:text-[#0a0a0a] sm:text-base"
+                className="shrink-0 text-sm font-extrabold tracking-[0.22em] text-neutral-400 transition-colors hover:text-[#1c1c1b] sm:text-base"
               >
                 {partner}
               </span>
@@ -25,7 +25,7 @@ export function PartnersAndStats() {
         </div>
       </section>
 
-      <section className="bg-[#0a0a0a] py-14 text-white sm:py-16">
+      <section className="bg-[#1c1c1b] py-14 text-white sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-8 lg:grid-cols-4">
             {IMPACT_STATS.map((stat) => (

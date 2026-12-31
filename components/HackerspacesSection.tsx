@@ -16,7 +16,7 @@ export function HackerspacesSection({ onOpenApply }: HackerspacesSectionProps) {
             <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#e50914]">
               Locations in Nigeria
             </span>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0a0a0a] sm:text-4xl">
+            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-4xl">
               Visit a PreciousTech Hackerspace near you
             </h2>
             <p className="mt-3 text-base text-neutral-600">
@@ -29,12 +29,12 @@ export function HackerspacesSection({ onOpenApply }: HackerspacesSectionProps) {
           {HACKERSPACES.map((space) => (
             <div
               key={space.city}
-              className="flex flex-col rounded-2xl border border-neutral-200 bg-white p-6 transition-all hover:border-[#0a0a0a] hover:shadow-lg"
+              className="flex flex-col rounded-2xl border border-neutral-200 bg-white p-6 transition-all hover:border-[#1c1c1b] hover:shadow-lg"
             >
               <span className="inline-flex w-fit rounded-full bg-[#e50914]/10 px-2.5 py-1 text-[11px] font-bold text-[#e50914]">
                 {space.tag}
               </span>
-              <h3 className="mt-3 text-xl font-extrabold text-[#0a0a0a]">{space.city}</h3>
+              <h3 className="mt-3 text-xl font-extrabold text-[#1c1c1b]">{space.city}</h3>
 
               <div className="mt-3 space-y-2 text-xs text-neutral-600">
                 <p className="flex items-start gap-2">
@@ -58,14 +58,14 @@ export function HackerspacesSection({ onOpenApply }: HackerspacesSectionProps) {
 
               <button
                 onClick={() => onOpenApply(`Campus Tour — ${space.city}`)}
-                className="mt-5 inline-flex items-center justify-center gap-1.5 rounded-lg border border-[#0a0a0a] py-2.5 text-xs font-bold text-[#0a0a0a] transition-colors hover:bg-[#0a0a0a] hover:text-white cursor-pointer"
+                className="mt-5 inline-flex items-center justify-center gap-1.5 rounded-lg border border-[#1c1c1b] py-2.5 text-xs font-bold text-[#1c1c1b] transition-colors hover:bg-[#1c1c1b] hover:text-white cursor-pointer"
               >
                 Book a Campus Tour <ArrowRight className="h-3.5 w-3.5" />
               </button>
             </div>
           ))}
 
-          <div className="flex flex-col rounded-2xl bg-[#0a0a0a] p-6 text-white">
+          <div className="flex flex-col rounded-2xl bg-[#1c1c1b] p-6 text-white">
             <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-bold text-white">
               <Globe2 className="h-3 w-3 text-[#e50914]" /> Nationwide &amp; Diaspora
             </span>

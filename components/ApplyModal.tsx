@@ -45,7 +45,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
         {submitted ? (
           <div className="py-6 text-center">
             <CheckCircle2 className="mx-auto h-12 w-12 text-[#e50914]" />
-            <h3 className="mt-4 text-2xl font-extrabold text-[#0a0a0a]">
+            <h3 className="mt-4 text-2xl font-extrabold text-[#1c1c1b]">
               Application Started!
             </h3>
             <p className="mt-2 text-sm text-neutral-600">
@@ -53,7 +53,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
             </p>
             <button
               onClick={handleClose}
-              className="mt-6 rounded-xl bg-[#0a0a0a] px-6 py-3 text-sm font-bold text-white cursor-pointer"
+              className="mt-6 rounded-xl bg-[#1c1c1b] px-6 py-3 text-sm font-bold text-white cursor-pointer"
             >
               Done
             </button>
@@ -63,7 +63,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
             <span className="inline-flex rounded bg-[#e50914]/10 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#e50914]">
               Next Cohort Enrollment
             </span>
-            <h3 className="mt-2 text-2xl font-extrabold text-[#0a0a0a]">
+            <h3 className="mt-2 text-2xl font-extrabold text-[#1c1c1b]">
               Start your application
             </h3>
             <p className="mt-1 text-sm text-neutral-600">
@@ -79,7 +79,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
                   required
                   type="text"
                   placeholder="Your full name"
-                  className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#0a0a0a]"
+                  className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#1c1c1b]"
                 />
               </div>
 
@@ -92,7 +92,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
                     required
                     type="email"
                     placeholder="you@example.com"
-                    className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#0a0a0a]"
+                    className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#1c1c1b]"
                   />
                 </div>
                 <div>
@@ -103,7 +103,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
                     required
                     type="tel"
                     placeholder="+234..."
-                    className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#0a0a0a]"
+                    className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#1c1c1b]"
                   />
                 </div>
               </div>
@@ -114,7 +114,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
                 </label>
                 <select
                   defaultValue={defaultCourse || COURSES[0].title}
-                  className="w-full rounded-xl border border-neutral-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-[#0a0a0a]"
+                  className="w-full rounded-xl border border-neutral-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-[#1c1c1b]"
                 >
                   {defaultCourse &&
                     !COURSES.some((c) => c.title === defaultCourse) && (
