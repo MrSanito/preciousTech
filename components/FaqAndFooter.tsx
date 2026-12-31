@@ -79,7 +79,7 @@ export function FaqAndFooter() {
                   <Phone className="h-4 w-4" /> +234 (0) 700 000 0000
                 </p>
                 <p className="flex items-center gap-2.5">
-                  <Mail className="h-4 w-4" /> admissions@precioustech.ng
+                  <Mail className="h-4 w-4" /> admissions@precioustechacademy.ng
                 </p>
                 <p className="flex items-center gap-2.5">
                   <MessageCircle className="h-4 w-4" /> Lagos · Abuja · Live Online
@@ -241,7 +241,7 @@ export function FaqAndFooter() {
           </div>
 
           <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs sm:flex-row">
-            <p>© {new Date().getFullYear()} PreciousTech Nigeria. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Precious Tech Academy Nigeria. All rights reserved.</p>
             <p className="text-neutral-500">
               Built with Next.js &amp; Tailwind CSS · Lagos &amp; Abuja
             </p>

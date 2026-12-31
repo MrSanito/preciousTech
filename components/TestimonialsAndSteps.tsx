@@ -118,7 +118,7 @@ export function TestimonialsAndSteps({ onOpenApply }: TestimonialsAndStepsProps)
               <div className="max-w-2xl">
                 <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
                   <Building className="h-3.5 w-3.5 text-[#e50914]" />
-                  PreciousTech For Business
+                  Precious Tech Academy For Business
                 </span>
                 <h2 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
                   Upskill your team for the AI &amp; digital era

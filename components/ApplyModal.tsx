@@ -49,7 +49,7 @@ export function ApplyModal({ isOpen, defaultCourse, onClose }: ApplyModalProps) 
               Application Started!
             </h3>
             <p className="mt-2 text-sm text-neutral-600">
-              Thanks for applying to PreciousTech. An advisor will contact you shortly to finalize your cohort start date and tuition plan.
+              Thanks for applying to Precious Tech Academy. An advisor will contact you shortly to finalize your cohort start date and tuition plan.
             </p>
             <button
               onClick={handleClose}

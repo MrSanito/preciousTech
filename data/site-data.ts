@@ -325,7 +325,7 @@ export const FAQS = [
   },
   {
     q: "Will I receive a certificate after graduation?",
-    a: "Yes! Upon completing your checkpoints and final capstone project, you earn a verified PreciousTech Certificate of Completion. Many tracks also prepare you for global exams from Microsoft, AWS, NVIDIA, Meta, and CompTIA.",
+    a: "Yes! Upon completing your checkpoints and final capstone project, you earn a verified Precious Tech Academy Certificate of Completion. Many tracks also prepare you for global exams from Microsoft, AWS, NVIDIA, Meta, and CompTIA.",
   },
   {
     q: "How do you help graduates get hired?",

@@ -17,7 +17,7 @@ export function HackerspacesSection({ onOpenApply }: HackerspacesSectionProps) {
               Locations in Nigeria
             </span>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-4xl">
-              Visit a PreciousTech Hackerspace near you
+              Visit a Precious Tech Academy Hackerspace near you
             </h2>
             <p className="mt-3 text-base text-neutral-600">
               Experience our collaborative coding campuses across Lagos and Abuja — or join live from anywhere in Nigeria.

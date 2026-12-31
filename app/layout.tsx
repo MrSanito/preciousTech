@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PreciousTech — Learn AI, Software Dev, Data & Tech Skills in Nigeria",
+  title: "Precious Tech Academy — Learn AI, Software Dev, Data & Tech Skills in Nigeria",
   description:
     "Launch your tech career with instructor-led, project-based bootcamps in AI, Software Development, Data Science, Cybersecurity, Cloud & Design. Online or in our Lagos & Abuja hackerspaces.",
 };

@@ -79,7 +79,7 @@ export function HeroSection({ onOpenApply }: HeroSectionProps) {
           <div className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-[#1c1c1b] shadow-2xl">
             <img
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
-              alt="Students collaborating inside PreciousTech bootcamp hackerspace"
+              alt="Students collaborating inside Precious Tech Academy bootcamp hackerspace"
               className="aspect-[4/3] w-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />

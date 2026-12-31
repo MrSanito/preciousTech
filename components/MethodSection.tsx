@@ -75,7 +75,7 @@ export function MethodSection() {
             The Hackerspace Method
           </span>
           <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#1c1c1b] sm:text-4xl">
-            Why 50,000+ learners chose PreciousTech
+            Why 50,000+ learners chose Precious Tech Academy
           </h2>
           <p className="mt-3 text-base text-neutral-600">
             Designed around active building, constant feedback, and real employer expectations.
@@ -109,7 +109,7 @@ export function MethodSection() {
             <div className="relative overflow-hidden rounded-2xl bg-[#1c1c1b]">
               <img
                 src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
-                alt="PreciousTech collaborative learning session"
+                alt="Precious Tech Academy collaborative learning session"
                 className="aspect-[16/10] w-full object-cover"
               />
               <div className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full bg-[#1c1c1b]/85 px-3 py-1.5 text-xs font-bold text-white backdrop-blur-xs">
