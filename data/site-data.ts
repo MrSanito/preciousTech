@@ -1,11 +1,12 @@
 export type SchoolCategory =
   | "All"
-  | "AI School"
+  | "AI & Robotics"
   | "Software Dev"
   | "Data & Analytics"
   | "Cybersecurity"
-  | "Cloud & DevOps"
-  | "Design"
+  | "Cloud, DevOps & IT"
+  | "Design & Publishing"
+  | "Game, 3D & Animation"
   | "Digital Marketing";
 
 export interface CourseItem {
@@ -26,12 +27,13 @@ export interface CourseItem {
 
 export const SCHOOL_CATEGORIES: SchoolCategory[] = [
   "All",
-  "AI School",
+  "AI & Robotics",
   "Software Dev",
   "Data & Analytics",
   "Cybersecurity",
-  "Cloud & DevOps",
-  "Design",
+  "Cloud, DevOps & IT",
+  "Design & Publishing",
+  "Game, 3D & Animation",
   "Digital Marketing",
 ];
 
@@ -58,7 +60,7 @@ export const IMPACT_STATS = [
 export const COURSES: CourseItem[] = [
   {
     id: "ai-developer-bootcamp",
-    school: "AI School",
+    school: "AI & Robotics",
     title: "AI Developer Bootcamp",
     badge: "Most Popular",
     certPrep: "NVIDIA Cert Prep",
@@ -80,7 +82,7 @@ export const COURSES: CourseItem[] = [
   },
   {
     id: "genai-for-professionals",
-    school: "AI School",
+    school: "AI & Robotics",
     title: "Generative AI for Professionals",
     badge: "New",
     description:
@@ -95,6 +97,28 @@ export const COURSES: CourseItem[] = [
       "Structured Prompting Frameworks",
       "Automating Reports, Docs & Customer Ops",
       "Responsible AI & Workplace Deployment",
+    ],
+    accent: "#e50914",
+  },
+  {
+    id: "robotics-studies",
+    school: "AI & Robotics",
+    title: "Robotics Studies",
+    badge: "New",
+    certPrep: "Hands-On Lab Certified",
+    description:
+      "Design, wire, and program smart robotic systems using microcontrollers, sensors, embedded C++/Python, and automation logic.",
+    duration: "16 weeks",
+    format: "Hackerspace & Labs",
+    level: "Beginner",
+    tuitionNgn: "₦460,000",
+    skills: ["Arduino & Raspberry Pi", "Sensors & Actuators", "Embedded Python/C++", "Circuit Design", "Automation"],
+    syllabus: [
+      "Electronics, Circuits & Microcontroller Basics",
+      "Reading Sensors & Controlling Motors and Actuators",
+      "Embedded Programming with Arduino & Python",
+      "Autonomous Navigation & IoT Integration",
+      "Capstone: Build & Demo a Working Robot Prototype",
     ],
     accent: "#e50914",
   },
@@ -121,19 +145,128 @@ export const COURSES: CourseItem[] = [
     accent: "#0a0a0a",
   },
   {
+    id: "website-development",
+    school: "Software Dev",
+    title: "Website Development",
+    certPrep: "Portfolio Certified",
+    description:
+      "Build fast, responsive business websites, landing pages, and dynamic web apps from scratch with HTML, CSS, JavaScript, and WordPress.",
+    duration: "12 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦280,000",
+    skills: ["HTML5 & CSS3", "JavaScript", "Responsive Design", "WordPress & CMS", "Web Hosting & SEO"],
+    syllabus: [
+      "HTML5 Semantics, CSS Layouts & Flexbox/Grid",
+      "Responsive Mobile-First Styling & Tailwind CSS",
+      "Interactive Websites with Modern JavaScript",
+      "CMS Development, Domains, Hosting & On-Page SEO",
+      "Capstone: Launch a Live Client Website",
+    ],
+    accent: "#0a0a0a",
+  },
+  {
+    id: "application-development-mobile-ios",
+    school: "Software Dev",
+    title: "Application Development (Mobile & iOS)",
+    badge: "New",
+    certPrep: "Mobile Dev Certified",
+    description:
+      "Create cross-platform Android and iOS mobile apps with smooth UI, native device features, API integration, and app store deployment.",
+    duration: "18 weeks",
+    format: "Online & Hackerspace",
+    level: "Intermediate",
+    tuitionNgn: "₦480,000",
+    skills: ["React Native / Flutter", "Swift & iOS Basics", "REST APIs", "State Management", "App Store Publishing"],
+    syllabus: [
+      "Mobile UX Principles & Cross-Platform Setup",
+      "Building Reusable Android & iOS Interfaces",
+      "Navigation, State Management & Local Storage",
+      "REST APIs, Push Notifications & Authentication",
+      "Testing, Play Store & Apple App Store Deployment",
+    ],
+    accent: "#0a0a0a",
+  },
+  {
+    id: "software-engineering-adse",
+    school: "Software Dev",
+    title: "Software Engineering (ADSE)",
+    badge: "Flagship",
+    certPrep: "ADSE Diploma Track",
+    description:
+      "Comprehensive diploma track covering software architecture, databases, OOP, full-stack engineering, testing, and enterprise delivery.",
+    duration: "36 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦680,000",
+    skills: ["Software Architecture", "OOP & Java/C#", "SQL & Databases", "Full-Stack Web", "QA & Agile"],
+    syllabus: [
+      "Programming Logic, Algorithms & Version Control",
+      "Object-Oriented Programming & Relational Databases",
+      "Modern Web, API & Enterprise Application Development",
+      "Software Testing, Security & Agile Team Workflows",
+      "Final Capstone: End-to-End Enterprise Software System",
+    ],
+    accent: "#0a0a0a",
+  },
+  {
+    id: "python-programming",
+    school: "Software Dev",
+    title: "Python Programming",
+    certPrep: "PCAP Prep",
+    description:
+      "Learn Python from zero to automation scripts, APIs, databases, and backend foundations used across AI, web, and data roles.",
+    duration: "10 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦240,000",
+    skills: ["Python 3", "OOP", "Scripting & Automation", "Flask / FastAPI", "File & Data Handling"],
+    syllabus: [
+      "Python Syntax, Data Types & Control Flow",
+      "Functions, Modules, Error Handling & File I/O",
+      "Object-Oriented Programming & Problem Solving",
+      "Working with APIs, JSON & SQLite/PostgreSQL",
+      "Automation Scripts & Mini Web App Capstone",
+    ],
+    accent: "#0a0a0a",
+  },
+  {
+    id: "blockchain-cryptocurrency",
+    school: "Software Dev",
+    title: "Blockchain & Cryptocurrency",
+    badge: "New",
+    certPrep: "Web3 Dev Certified",
+    description:
+      "Understand distributed ledgers, crypto fundamentals, smart contracts, Solidity, and decentralized app (dApp) development.",
+    duration: "14 weeks",
+    format: "Online & Hackerspace",
+    level: "Intermediate",
+    tuitionNgn: "₦440,000",
+    skills: ["Blockchain Fundamentals", "Solidity", "Smart Contracts", "Web3.js / Ethers.js", "Crypto Security"],
+    syllabus: [
+      "How Blockchains, Wallets & Consensus Mechanisms Work",
+      "Cryptocurrency Ecosystems, DeFi & Token Standards",
+      "Writing & Testing Smart Contracts with Solidity",
+      "Building & Connecting dApp Front-Ends",
+      "Smart Contract Auditing & Security Best Practices",
+    ],
+    accent: "#0a0a0a",
+  },
+  {
     id: "data-analyst-powerbi",
     school: "Data & Analytics",
-    title: "Data Analyst Bootcamp (Power BI)",
+    title: "Data Analysis, Analytics & Data Entry",
     certPrep: "Microsoft PL-300 Prep",
     description:
-      "Turn raw business data into executive dashboards using SQL, Excel, Python, and Microsoft Power BI.",
+      "Master accurate data entry workflows, spreadsheet operations, SQL querying, and executive Power BI dashboards for business decisions.",
     duration: "12 weeks",
     format: "Online & Hackerspace",
     level: "Beginner",
     tuitionNgn: "₦360,000",
-    skills: ["SQL", "Excel", "Power BI", "DAX", "Data Storytelling"],
+    skills: ["Data Entry", "Excel & Google Sheets", "SQL", "Power BI & DAX", "Data Storytelling"],
     syllabus: [
-      "Advanced Excel & Business Statistics",
+      "Accurate Data Entry, Cleaning & Validation Workflows",
+      "Advanced Excel, Pivot Tables & Business Statistics",
       "Querying Relational Databases with SQL",
       "Data Modeling & DAX in Power BI",
       "Executive Dashboards & Portfolio Capstone",
@@ -161,6 +294,28 @@ export const COURSES: CourseItem[] = [
     accent: "#1d4ed8",
   },
   {
+    id: "data-engineering",
+    school: "Data & Analytics",
+    title: "Data Engineering",
+    badge: "New",
+    certPrep: "Cloud Data Prep",
+    description:
+      "Build reliable ETL pipelines, data warehouses, and scalable analytics infrastructure using SQL, Python, dbt, and cloud platforms.",
+    duration: "16 weeks",
+    format: "Online & Hackerspace",
+    level: "Intermediate",
+    tuitionNgn: "₦500,000",
+    skills: ["Python & SQL", "ETL Pipelines", "Apache Airflow", "Data Warehousing", "dbt & Spark"],
+    syllabus: [
+      "Data Modeling, Warehousing & Lakehouse Concepts",
+      "Building Batch & Streaming Ingestion Pipelines",
+      "Workflow Orchestration with Airflow & Transformations with dbt",
+      "Cloud Storage, BigQuery/Snowflake & Performance Tuning",
+      "Capstone: Production-Grade Analytics Data Pipeline",
+    ],
+    accent: "#1d4ed8",
+  },
+  {
     id: "cybersecurity-bootcamp",
     school: "Cybersecurity",
     title: "Cybersecurity Bootcamp",
@@ -182,17 +337,37 @@ export const COURSES: CourseItem[] = [
     accent: "#b91c1c",
   },
   {
+    id: "network-engineering",
+    school: "Cybersecurity",
+    title: "Network Engineering",
+    certPrep: "Cisco CCNA Prep",
+    description:
+      "Design, configure, and troubleshoot enterprise LAN/WAN networks, routing, switching, firewalls, and wireless infrastructure.",
+    duration: "14 weeks",
+    format: "Online & Hackerspace",
+    level: "Intermediate",
+    tuitionNgn: "₦390,000",
+    skills: ["TCP/IP & Subnetting", "Routing & Switching", "Cisco Packet Tracer", "Firewalls & VPNs", "Network Monitoring"],
+    syllabus: [
+      "OSI Model, IPv4/IPv6 Addressing & Subnetting",
+      "VLANs, Switching & Inter-VLAN Routing",
+      "OSPF, NAT, DHCP & Wireless Networking",
+      "Network Security, ACLs, VPNs & Troubleshooting Labs",
+    ],
+    accent: "#b91c1c",
+  },
+  {
     id: "cloud-devops-bootcamp",
-    school: "Cloud & DevOps",
-    title: "Cloud & DevOps Bootcamp",
+    school: "Cloud, DevOps & IT",
+    title: "Cloud Computing & DevOps Engineering",
     certPrep: "AWS Cloud Practitioner",
     description:
-      "Architect scalable cloud infrastructure with AWS, Docker, Kubernetes, Terraform, and CI/CD pipelines.",
+      "Architect scalable cloud infrastructure and automate deployments with AWS, Docker, Kubernetes, Terraform, and CI/CD pipelines.",
     duration: "16 weeks",
     format: "Online & Hackerspace",
     level: "Intermediate",
     tuitionNgn: "₦490,000",
-    skills: ["AWS", "Docker", "Kubernetes", "Terraform", "GitHub Actions"],
+    skills: ["AWS & Cloud Computing", "Docker", "Kubernetes", "Terraform", "GitHub Actions & CI/CD"],
     syllabus: [
       "Linux Administration & Networking",
       "Cloud Architecture on AWS & Azure",
@@ -202,8 +377,48 @@ export const COURSES: CourseItem[] = [
     accent: "#0f766e",
   },
   {
+    id: "network-admin-it-support",
+    school: "Cloud, DevOps & IT",
+    title: "Network Administration & IT Support",
+    certPrep: "CompTIA A+ & Network+ Prep",
+    description:
+      "Train for helpdesk and sysadmin careers covering hardware/OS troubleshooting, Windows/Linux servers, Active Directory, and user support.",
+    duration: "10 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦260,000",
+    skills: ["Hardware & OS Support", "Active Directory", "Windows & Linux", "Ticketing Systems", "LAN Troubleshooting"],
+    syllabus: [
+      "PC Hardware, Operating Systems & Preventive Maintenance",
+      "User Accounts, Permissions & Active Directory Administration",
+      "Network Setup, Printers, DNS/DHCP & Remote Support",
+      "ITIL Ticketing Workflows & Customer Communication",
+    ],
+    accent: "#0f766e",
+  },
+  {
+    id: "it-project-management",
+    school: "Cloud, DevOps & IT",
+    title: "IT Project Management",
+    certPrep: "CAPM / Scrum Prep",
+    description:
+      "Lead software and IT delivery teams using Agile, Scrum, Kanban, risk management, budgeting, and tools like Jira and Notion.",
+    duration: "10 weeks",
+    format: "Online & Hackerspace",
+    level: "All Levels",
+    tuitionNgn: "₦310,000",
+    skills: ["Agile & Scrum", "Jira & Trello", "Stakeholder Mgmt", "Risk & Budgeting", "Sprint Planning"],
+    syllabus: [
+      "Project Lifecycles, Scope Definition & Documentation",
+      "Agile, Scrum Ceremonies & Kanban Boards in Jira",
+      "Resource Planning, Risk Mitigation & Vendor Management",
+      "Delivery Metrics, Reporting & Executive Presentations",
+    ],
+    accent: "#0f766e",
+  },
+  {
     id: "ux-ui-design",
-    school: "Design",
+    school: "Design & Publishing",
     title: "UX & UI Design Bootcamp",
     certPrep: "Portfolio Certified",
     description:
@@ -220,6 +435,107 @@ export const COURSES: CourseItem[] = [
       "Usability Testing & Case Study Portfolio",
     ],
     accent: "#7c3aed",
+  },
+  {
+    id: "graphic-design",
+    school: "Design & Publishing",
+    title: "Graphic Design",
+    certPrep: "Adobe Tools Certified",
+    description:
+      "Create eye-catching brand identities, social media visuals, flyers, and print collateral using Photoshop, Illustrator, and Canva.",
+    duration: "10 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦240,000",
+    skills: ["Adobe Photoshop", "Adobe Illustrator", "Branding & Logos", "Typography & Color", "Print & Social Design"],
+    syllabus: [
+      "Design Principles, Color Theory & Typography Mastery",
+      "Vector Illustration, Logos & Brand Kits in Illustrator",
+      "Photo Manipulation & Marketing Creatives in Photoshop",
+      "Print Preparation, Client Briefs & Portfolio Building",
+    ],
+    accent: "#7c3aed",
+  },
+  {
+    id: "computer-desktop-publishing",
+    school: "Design & Publishing",
+    title: "Computer Desktop Publishing",
+    certPrep: "Office & Print Certified",
+    description:
+      "Master professional document layout, office productivity, brochures, magazines, and print-ready publishing with Word, CorelDRAW, and InDesign.",
+    duration: "8 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦160,000",
+    skills: ["CorelDRAW", "Microsoft Office", "Adobe InDesign", "Page Layout", "Print Production"],
+    syllabus: [
+      "Computer Basics, Typing Accuracy & Microsoft Word/Excel",
+      "Document Formatting, Reports & Presentation Design",
+      "Flyers, Cards & Print Layouts with CorelDRAW & InDesign",
+      "Pre-Press Checks, PDF Exporting & Publishing Projects",
+    ],
+    accent: "#7c3aed",
+  },
+  {
+    id: "game-development",
+    school: "Game, 3D & Animation",
+    title: "Game Development",
+    badge: "New",
+    certPrep: "Unity / Unreal Track",
+    description:
+      "Design and code interactive 2D and 3D games with physics, level design, gameplay mechanics, C# scripting, and cross-platform builds.",
+    duration: "18 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦450,000",
+    skills: ["Unity Engine", "C# Scripting", "Level Design", "Game Physics & UI", "2D/3D Prototyping"],
+    syllabus: [
+      "Game Design Principles & Engine Fundamentals",
+      "C# Scripting, Player Controls & Gameplay Loops",
+      "Physics, Collisions, Audio & Particle Systems",
+      "UI/HUD Design, Optimization & Publishing a Playable Game",
+    ],
+    accent: "#4f46e5",
+  },
+  {
+    id: "3d-modeling",
+    school: "Game, 3D & Animation",
+    title: "3D Modeling",
+    certPrep: "Blender Portfolio Track",
+    description:
+      "Craft realistic 3D products, characters, environments, and architectural assets with Blender modeling, texturing, lighting, and rendering.",
+    duration: "12 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦320,000",
+    skills: ["Blender", "Hard-Surface Modeling", "UV Unwrapping", "PBR Materials", "Lighting & Rendering"],
+    syllabus: [
+      "Blender Workspace, Navigation & Mesh Fundamentals",
+      "Hard-Surface & Environment Modeling Techniques",
+      "UV Mapping, Shading & Realistic PBR Textures",
+      "Studio Lighting, Camera Framing & Final Renders",
+    ],
+    accent: "#4f46e5",
+  },
+  {
+    id: "animation",
+    school: "Game, 3D & Animation",
+    title: "Animation",
+    certPrep: "Showreel Certified",
+    description:
+      "Bring stories and brands to life through 2D motion graphics, 3D character animation, rigging, keyframing, and video compositing.",
+    duration: "14 weeks",
+    format: "Online & Hackerspace",
+    level: "Beginner",
+    tuitionNgn: "₦350,000",
+    skills: ["2D Motion Graphics", "3D Animation", "After Effects", "Blender Rigging", "Storyboarding"],
+    syllabus: [
+      "Principles of Animation, Timing & Storyboarding",
+      "2D Motion Graphics & Explainer Videos in After Effects",
+      "Character Rigging, Walk Cycles & Keyframe Animation",
+      "Sound Sync, Compositing & Demo Showreel Capstone",
+    ],
+    accent: "#4f46e5",
   },
   {
     id: "digital-marketing-ai",

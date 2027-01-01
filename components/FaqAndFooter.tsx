@@ -206,11 +206,13 @@ export function FaqAndFooter() {
                 Schools
               </h4>
               <ul className="mt-4 space-y-2.5 text-sm">
-                <li><a href="#courses" className="hover:text-white">AI School</a></li>
+                <li><a href="#courses" className="hover:text-white">AI &amp; Robotics</a></li>
                 <li><a href="#courses" className="hover:text-white">Software Development</a></li>
                 <li><a href="#courses" className="hover:text-white">Data &amp; Analytics</a></li>
                 <li><a href="#courses" className="hover:text-white">Cybersecurity</a></li>
-                <li><a href="#courses" className="hover:text-white">Cloud &amp; DevOps</a></li>
+                <li><a href="#courses" className="hover:text-white">Cloud, DevOps &amp; IT</a></li>
+                <li><a href="#courses" className="hover:text-white">Design &amp; Publishing</a></li>
+                <li><a href="#courses" className="hover:text-white">Game, 3D &amp; Animation</a></li>
               </ul>
             </div>
 
